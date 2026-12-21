@@ -1,0 +1,6 @@
+{
+  "name": "PortBridge",
+  "description": "macOS-inspired external drive detector and mobile file transfer browser with live previews, real USB & folder mounting, and auto-open watcher scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
